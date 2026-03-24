@@ -1,0 +1,12 @@
+{
+  "name": "videosos-skills",
+  "description": "videosos 프로젝트 전용 Claude Code 스킬 — 배포 체크, AI 파이프라인 디버깅, DB 스키마 관리",
+  "version": "1.0.0",
+  "author": {
+    "name": "eunjinemo-coder"
+  },
+  "homepage": "https://github.com/eunjinemo-coder/videosos-skills",
+  "repository": "https://github.com/eunjinemo-coder/videosos-skills",
+  "license": "MIT",
+  "keywords": ["videosos", "nextjs", "supabase", "ai-pipeline", "deploy", "skills"]
+}
